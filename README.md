@@ -1,2 +1,2 @@
-# linux-administration-labs
-Hands-on Linux system administration labs focused on networking, server configuration, and troubleshooting.
+# it-infrastructure-labs
+Hands-on IT infrastructure labs covering hardware, software, Linux system administration, networking, cloud computing, and technical troubleshooting.
