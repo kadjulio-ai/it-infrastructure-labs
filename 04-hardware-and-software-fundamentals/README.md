@@ -19,8 +19,7 @@ The exercises focused on identifying hardware components, understanding operatin
 
 PowerShell and Windows system management tools were used to collect hardware information.
 
-<br>
-
+<br><br>
 ![System Information](screenshots/system-info.png)
 *Figure 1 - General system information and hardware specifications.*
 
