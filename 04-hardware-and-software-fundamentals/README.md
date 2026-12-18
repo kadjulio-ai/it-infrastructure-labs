@@ -23,7 +23,7 @@ PowerShell and Windows system management tools were used to collect hardware inf
 ![System Information](screenshots/system-info.png)
 *Figure 1 - General system information and hardware specifications.*
 
-
+<br>
 
 ### CPU
 
