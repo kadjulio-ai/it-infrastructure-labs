@@ -19,6 +19,7 @@ The exercises focused on identifying hardware components, understanding operatin
 
 PowerShell and Windows system management tools were used to collect hardware information.
 
+<br>
 
 ![System Information](screenshots/system-info.png)
 *Figure 1 - General system information and hardware specifications.*
@@ -32,11 +33,12 @@ PowerShell and Windows system management tools were used to collect hardware inf
 - 8 logical processors
 - Base frequency: 2.40 GHz
 
+<br>
 
 ![CPU information](screenshots/cpu-info.png)
 *Figure 2 - CPU model, physical cores and logical processors.*
 
-
+<br>
 
 ### Memory
 
@@ -44,7 +46,7 @@ PowerShell and Windows system management tools were used to collect hardware inf
 - Configuration: 2 × 8 GB
 - Reported speed: 3200 MHz
 
-
+<br>
 ![Memory information](screenshots/memory-info.png)
 *Figure 3 - Installed RAM modules and memory speed.*
 
