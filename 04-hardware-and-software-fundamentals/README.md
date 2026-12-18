@@ -146,6 +146,8 @@ No warning icons or error indicators were observed in Device Manager during the 
 
 The `Win32_PnPSignedDriver` class was used to retrieve driver names, providers, and version information.
 
+<br><br>
+
 ## 5. Windows Event Viewer and Log Analysis
 
 Windows System logs were inspected using PowerShell and the `Get-WinEvent` command.
@@ -166,6 +168,8 @@ An installation error involving the Microsoft.YourPhone application package was 
 The event was examined to understand how Windows records update-related errors.
 
 The exercise demonstrated that an isolated error event does not necessarily indicate a persistent operating system or hardware problem.
+
+<br><br>
 
 ## 6. Performance Monitoring
 
@@ -223,6 +227,8 @@ Disk activity was also observed for processes such as `SnippingTool.exe` and `Ms
 
 This exercise demonstrated how to identify resource-intensive processes and investigate potential performance bottlenecks.
 
+<br><br>
+
 ## 7. Windows System Integrity Verification
 
 Two built-in Windows diagnostic tools were used to inspect system integrity.
@@ -272,6 +278,8 @@ No component store corruption was detected.
 <br>
 
 This exercise demonstrated the difference between checking protected Windows system files with SFC and inspecting the Windows component store with DISM.
+
+<br><br>
 
 ## 8. Key Learnings
 
