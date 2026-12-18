@@ -26,6 +26,8 @@ PowerShell and Windows system management tools were used to collect hardware inf
 - 8 logical processors
 - Base frequency: 2.40 GHz
 
+(screenshots/cpu-info.png)
+
 ### Memory
 
 - Total installed memory: 16 GB
