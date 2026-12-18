@@ -19,6 +19,9 @@ The exercises focused on identifying hardware components, understanding operatin
 
 PowerShell and Windows system management tools were used to collect hardware information.
 
+![System Information](screenshots/system-info.png)
+*Figure 1 - General system information and hardware specifications.*
+
 ### CPU
 
 - Intel Core i5-1135G7
@@ -27,12 +30,16 @@ PowerShell and Windows system management tools were used to collect hardware inf
 - Base frequency: 2.40 GHz
 
 ![CPU information](screenshots/cpu-info.png)
+*Figure 2 - CPU model, physical cores and logical processors.*
 
 ### Memory
 
 - Total installed memory: 16 GB
 - Configuration: 2 × 8 GB
 - Reported speed: 3200 MHz
+
+![Memory information](screenshots/memory-info.png)
+*Figure 3 - Installed RAM modules and memory speed.*
 
 ### Storage
 
@@ -45,6 +52,9 @@ PowerShell and Windows system management tools were used to collect hardware inf
 The physical SSD contains five partitions, including the Windows system partition, recovery partition, and the C: and D: volumes.
 
 The C: and D: drives are separate volumes on the same physical SSD, not separate physical disks.
+
+![Storage information](screenshots/storage-info.png)
+*Figure 4 - NVMe SSD identification and health status.*
 
 ## 2. Operating System and Storage Fundamentals
 
@@ -60,6 +70,9 @@ The exercises covered:
 
 These activities helped distinguish physical storage devices from logical partitions and volumes.
 
+![Disk partitions](screenshots/disk-partitions.png)
+*Figure 5 - Disk partition layout and volume configuration.*
+
 ## 3. BIOS, UEFI and Boot Process
 
 The system firmware configuration was inspected using System Information and PowerShell.
@@ -71,7 +84,14 @@ Results:
 - Disk partition style: GPT
 - Windows Boot Manager executable: `\EFI\Microsoft\Boot\bootmgfw.efi`
 
+![UEFI Secure Boot](screenshots/uefi-secure-boot.png)
+*Figure 6 - UEFI firmware mode and Secure Boot status.*
+
+
 The `bcdedit` command was used to inspect Windows Boot Manager configuration.
+
+![Boot manager](screenshots/boot-manager.png)
+*Figure 7 - Windows Boot Manager configuration.*
 
 This exercise demonstrated how UEFI firmware, the EFI System Partition, Windows Boot Manager, and the operating system startup process are related.
 
@@ -85,6 +105,10 @@ The following hardware components and drivers were identified:
 - Intel Wireless-AC 9462
 - Realtek PCIe GbE Family Controller
 - Realtek Audio components
+
+![Drivers inventory](screenshots/driver-inventory.png)
+*Figure 8 - Installed graphics and network drivers.*
+
 
 No warning icons or error indicators were observed in Device Manager during the inspection.
 
@@ -100,6 +124,9 @@ An installation error involving the Microsoft.YourPhone application package was 
 - Provider: Microsoft-Windows-WindowsUpdateClient
 - Error code: `0x80073D02`
 
+![System event log](screenshots/system-event-log.png)
+*Figure 9 - Windows System event log inspection.*
+
 The event was examined to understand how Windows records update-related errors.
 
 The exercise demonstrated that an isolated error event does not necessarily indicate a persistent operating system or hardware problem.
@@ -114,10 +141,16 @@ The following values were observed during a normal usage session:
 
 | Resource | Observed usage |
 |---|---:|
-| CPU | 18% |
-| Memory | 53% (8.3 GB of 15.7 GB) |
-| Disk | 0% |
-| GPU | 3% |
+| CPU | 24% |
+| Memory | 54% (8.5 GB of 15.7 GB) |
+| Disk | 1% |
+| GPU | 10% |
+
+![Task manager - performance monitoring](screenshots/performance-monitoring.png)
+*Figure 10 - System resource utilization in Task Manager.*
+
+![Task manager - process monitoring](screenshots/process-monitoring.png)
+*Figure 11 - Running processes and resource consumption.*
 
 ### Resource Monitor
 
@@ -130,7 +163,13 @@ The following areas were inspected:
 
 Processes such as `Chrome.exe`, `Explorer.exe`, `MsMpEng.exe`, and `dwm.exe` were identified during memory inspection.
 
+![Resource monitor memory](screenshots/resource-monitor-memory.png)
+*Figure 12 - Physical memory usage and process allocation.*
+
 Disk activity was also observed for processes such as `SnippingTool.exe` and `MsMpEng.exe`.
+
+![Resource monitor disk](screenshots/resource-monitor-disk.png)
+*Figure 13 - Disk read and write activity by process.*
 
 This exercise demonstrated how to identify resource-intensive processes and investigate potential performance bottlenecks.
 
@@ -150,6 +189,9 @@ Result:
 
 Windows Resource Protection found corrupted files and successfully repaired them.
 
+![SFC repair](screenshots/sfc.png)
+*Figure 14 - System File Checker detecting and repairing corrupted files.*
+
 The CBS log was subsequently inspected to identify the repaired component.
 
 The log indicated that the following file was repaired:
@@ -167,6 +209,9 @@ DISM /Online /Cleanup-Image /ScanHealth
 Result:
 
 No component store corruption was detected.
+
+![DISM scanhealth](screenshots/dism.png)
+*Figure 15 - DISM component store health verification.*
 
 This exercise demonstrated the difference between checking protected Windows system files with SFC and inspecting the Windows component store with DISM.
 
