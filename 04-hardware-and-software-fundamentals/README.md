@@ -116,6 +116,7 @@ The `bcdedit` command was used to inspect Windows Boot Manager configuration.
 <br>
 
 ![Boot manager](screenshots/boot-manager.png)
+
 *Figure 7 - Windows Boot Manager configuration.*
 
 <br>
