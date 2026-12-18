@@ -121,7 +121,9 @@ The `bcdedit` command was used to inspect Windows Boot Manager configuration.
 <br>
 
 This exercise demonstrated how UEFI firmware, the EFI System Partition, Windows Boot Manager, and the operating system startup process are related.
+
 <br><br>
+
 ## 4. Device Drivers
 
 Device drivers were inspected through Device Manager and PowerShell.
