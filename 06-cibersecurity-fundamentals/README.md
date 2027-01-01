@@ -373,7 +373,7 @@ The generated files were:
 
 ![SSH key generation](screenshots/ssh-key-generation.png)
 
-*Figure 5 - Public and private SSH key pair generation using ssh-keygen.*
+*Figure 5 - Public and private SSH key pair generation using ssh-keygen. (some parts were intentionally omitted)*
 <br>
 <br>
 
