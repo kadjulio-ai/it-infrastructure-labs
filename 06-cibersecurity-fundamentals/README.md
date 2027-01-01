@@ -53,7 +53,7 @@ A more detailed scan was performed to inspect the server's exposed services.
 
 ![Nmap scan](screenshots/nmap-scan.png)
 
-*Figure 1 - Nmap scan output showing open ports and OpenSSH service identification*
+*Figure 1 - Nmap scan output showing open ports and OpenSSH service identification.*
 <br>
 <br>
 
@@ -139,7 +139,7 @@ Results showed:
 
 ![UFW status](screenshots/ufw-status.png)
 
-*Figure 2 - UFW status showing default policies and port 22 allowed*
+*Figure 2 - UFW status showing default policies and port 22 allowed.*
 <br>
 <br>
 
@@ -209,7 +209,7 @@ ip -br addr
 sudo tcpdump -i enp0s3 -c 10
 ```
 
-The capture showed different types of network traffic, including:
+The output showed different types of network traffic, including:
 
 - ICMPv6 router advertisements
 - Multicast listener reports
@@ -223,6 +223,13 @@ sudo tcpdump -i enp0s3 -n port 53 -c 10
 ```
 
 DNS queries and responses were observed, including A (IPv4) and AAAA (IPv6) records.
+<br>
+
+![DNS packet capture](screenshots/tcpdump-dns.png)
+
+*Figure 3 - DNS queries and responses showing A and AAAA records.*
+<br>
+<br>
 
 ### Test 11 – HTTP/HTTPS Traffic Analysis
 
@@ -249,6 +256,13 @@ The response headers included:
 - X-Content-Type-Options
 - Referrer-Policy
 - Cache-Control
+<br>
+
+![HTTPS headers](screenshots/https-headers.png)
+
+*Figure 4 - curl -I command output showing HTTPS security headers.*
+<br>
+<br>
 
 These headers provide information about browser security policies, transport security, and caching behavior.
 
@@ -352,6 +366,13 @@ The generated files were:
 
 - `id_ed25519` – private key
 - `id_ed25519.pub` – public key
+<br>
+
+![SSH key generation](screenshots/ssh-key-generation.png)
+
+*Figure 5 - Public and private SSH key pair generation using ssh-keygen.*
+<br>
+<br>
 
 The public key file was checked:
 
@@ -397,6 +418,14 @@ ssh -i "$env:USERPROFILE\.ssh\id_ed25519" -p 2222 kate@localhost
 
 Authentication succeeded. The private key passphrase was requested instead of the Ubuntu account password.
 
+<br>
+
+![SSH public key login](screenshots/ssh-key-login.png)
+
+*Figure 6 - Successful SSH connection using private key authentication.*
+<br>
+<br>
+
 This confirmed that public key authentication was working correctly.
 
 ### Test 18 – SSH Hardening
@@ -435,6 +464,13 @@ pubkeyauthentication yes
 passwordauthentication no
 x11forwarding no
 ```
+<br>
+
+![SSH hardening](screenshots/ssh-hardening.png)
+
+*Figure 7 - Three SSH configuration parameters modified to harden security.*
+<br.
+<br>
 
 The SSH service was reloaded:
 
