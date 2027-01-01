@@ -49,6 +49,11 @@ nmap 127.0.0.1
 ```
 
 A more detailed scan was performed to inspect the server's exposed services.
+<br>
+![Nmap scan](screenshots/nmap-scan.png)
+*Figure 1 - Nmap scan output showing open ports and OpenSSH service identification*
+<br>
+
 
 ### Test 02 – Service Identification
 
@@ -128,6 +133,10 @@ Results showed:
 - Default incoming policy: deny
 - Default outgoing policy: allow
 - SSH port 22 allowed for IPv4 and IPv6
+<br>
+![UFW status](screenshots/ufw-status.png)
+*Figure 2 - UFW status showing default policies and port 22 allowed*
+<br>
 
 ### Test 07 – Firewall Blocking Log Inspection
 
