@@ -427,9 +427,10 @@ Authentication succeeded. The private key passphrase was requested instead of th
 
 *Figure 6 - Successful SSH connection using private key authentication.*
 <br>
-<br>
 
 This confirmed that public key authentication was working correctly.
+<br>
+
 
 ### Test 18 – SSH Hardening
 
