@@ -50,7 +50,9 @@ nmap 127.0.0.1
 
 A more detailed scan was performed to inspect the server's exposed services.
 <br>
+
 ![Nmap scan](screenshots/nmap-scan.png)
+
 *Figure 1 - Nmap scan output showing open ports and OpenSSH service identification*
 <br>
 
