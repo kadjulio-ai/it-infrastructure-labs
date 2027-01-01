@@ -257,7 +257,7 @@ The response headers included:
 - Referrer-Policy
 - Cache-Control
 
-These headers help enforce secure browser behavior and reduce certain web-based security risks.
+These headers provide information about browser security policies, transport security, and caching behavior. They additionaly help enforce secure browser behavior and reduce certain web-based security risks.
 
 <br>
 
@@ -268,8 +268,6 @@ These headers help enforce secure browser behavior and reduce certain web-based 
 Note: The Content-Security-Policy (CSP) header was included in the server response but is not displayed in full in the screenshot due to its considerable length. It defines the permitted sources for different types of web content.
 <br>
 <br>
-
-These headers provide information about browser security policies, transport security, and caching behavior.
 
 ### Test 12 – Network Connection Inspection
 
