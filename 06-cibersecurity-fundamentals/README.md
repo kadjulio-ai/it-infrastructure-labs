@@ -256,11 +256,16 @@ The response headers included:
 - X-Content-Type-Options
 - Referrer-Policy
 - Cache-Control
+
+These headers help enforce secure browser behavior and reduce certain web-based security risks.
+
 <br>
 
 ![HTTPS headers](screenshots/https-headers.png)
 
 *Figure 4 - curl -I command output showing HTTPS security headers.*
+
+Note: The Content-Security-Policy (CSP) header was included in the server response but is not displayed in full in the screenshot due to its considerable length. It defines the permitted sources for different types of web content.
 <br>
 <br>
 
