@@ -430,7 +430,7 @@ Authentication succeeded. The private key passphrase was requested instead of th
 
 This confirmed that public key authentication was working correctly.
 <br>
-
+<br>
 
 ### Test 18 – SSH Hardening
 
